@@ -9,4 +9,4 @@ authors:
     orcid: "https://orcid.org/0000-0001-6426-7079"
     affiliation: "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency (ISAS/JAXA)"
 repository-code: "https://github.com/yutaro-enomoto/info-weighted-fdt"
-# doi: 10.5281/zenodo.XXXXXXX   # add after the first Zenodo release
+doi: 10.5281/zenodo.25314915
