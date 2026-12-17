@@ -1,0 +1,4 @@
+a=1.0,b=0.0:  offline reduction 0.8959 = I_mut 0.8959 | real-time: Y only MMSE 0.8958, Y only coloring 0.8959 (k=0.833, c=0.000), +past force 0.8959 <= I(Y->xi) 0.8959
+a=1.0,b=1.0:  offline reduction 1.0265 = I_mut 1.0265 | real-time: Y only MMSE 0.7781, Y only coloring 0.8959 (k=0.833, c=0.833), +past force 0.8959 <= I(Y->xi) 0.8959
+a=0.3,b=1.0:  offline reduction 0.9025 = I_mut 0.9025 | real-time: Y only MMSE 0.0689, Y only coloring 0.1856 (k=1.016, c=0.999), +past force 0.1858 <= I(Y->xi) 0.1858
+a=0.0,b=1.0:  offline reduction 0.8959 = I_mut 0.8959 | real-time: Y only MMSE -0.0000, Y only coloring 0.0000 (k=0.000, c=0.000), +past force 0.0000 <= I(Y->xi) 0.0000

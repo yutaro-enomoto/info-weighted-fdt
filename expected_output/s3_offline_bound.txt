@@ -1,0 +1,9 @@
+1-bit sensor                   sn=0.10: 1/2 ln(S/S_e) = 0.4976 <= I = 0.6215  (gap 0.1239)
+2-bit sensor                   sn=0.10: 1/2 ln(S/S_e) = 1.0053 <= I = 1.1992  (gap 0.1938)
+analog Gaussian sensor         sn=0.10: 1/2 ln(S/S_e) = 2.3076 = I
+1-bit sensor                   sn=0.50: 1/2 ln(S/S_e) = 0.3560 <= I = 0.3733  (gap 0.0173)
+2-bit sensor                   sn=0.50: 1/2 ln(S/S_e) = 0.5904 <= I = 0.6131  (gap 0.0227)
+analog Gaussian sensor         sn=0.50: 1/2 ln(S/S_e) = 0.8047 = I
+1-bit sensor                   sn=1.00: 1/2 ln(S/S_e) = 0.1916 <= I = 0.1931  (gap 0.0016)
+2-bit sensor                   sn=1.00: 1/2 ln(S/S_e) = 0.2729 <= I = 0.2760  (gap 0.0031)
+analog Gaussian sensor         sn=1.00: 1/2 ln(S/S_e) = 0.3466 = I

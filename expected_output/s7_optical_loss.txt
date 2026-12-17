@@ -1,0 +1,4 @@
+eps=0.1, eta=0.0, V=1, nu=1: exact 1.111111  formula 1.111111  first-order V+eps*nu*e^-iota 1.100000
+eps=0.1, eta=0.5, V=0.1, nu=1: exact 0.152632  formula 0.152632  first-order V+eps*nu*e^-iota 0.150000
+eps=0.01, eta=0.9, V=0.03, nu=1: exact 0.031001  formula 0.031001  first-order V+eps*nu*e^-iota 0.031000
+eps=0.05, eta=0.7, V=0.2, nu=5.0: exact 0.219815  formula 0.219815  first-order V+eps*nu*e^-iota 0.219737

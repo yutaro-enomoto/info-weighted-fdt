@@ -1,0 +1,5 @@
+R=1e+03 WRC=6.28e-08: optimal 4.8486e-23  parallel-T law 4.8486e-23  ratio 1.000000   iota=3.50 nats
+R=2e+05 WRC=1.26e-05: optimal 4.9992e-23  parallel-T law 4.9992e-23  ratio 1.000000   iota=8.77 nats
+R=1e+07 WRC=6.28e-04: optimal 5.0000e-23  parallel-T law 5.0000e-23  ratio 1.000000   iota=12.69 nats
+R=1e+07 WRC=1.88e+00: optimal 4.9999e-23  parallel-T law 4.9999e-23  ratio 1.000000   iota=11.17 nats
+R=1e+08 WRC=6.28e+00: optimal 4.9999e-23  parallel-T law 4.9999e-23  ratio 1.000000   iota=11.36 nats

@@ -1,0 +1,6 @@
+trial 0: Schur/closed form = 1.000000   (|chi (1/H0 + i W a^2/Zc) - 1| = 2.3e-16)
+trial 1: Schur/closed form = 1.000000   (|chi (1/H0 + i W a^2/Zc) - 1| = 2.7e-20)
+trial 2: Schur/closed form = 1.000000   (|chi (1/H0 + i W a^2/Zc) - 1| = 2.3e-16)
+trial 3: Schur/closed form = 1.000000   (|chi (1/H0 + i W a^2/Zc) - 1| = 1.1e-16)
+trial 4: Schur/closed form = 1.000000   (|chi (1/H0 + i W a^2/Zc) - 1| = 2.1e-17)
+trial 5: Schur/closed form = 1.000000   (|chi (1/H0 + i W a^2/Zc) - 1| = 2.4e-17)

@@ -1,0 +1,23 @@
+--- readout-limited regime (kappa = 1e-4 N/V)
+R=1e+04 Snx=1e-30:  optimal 1.291e-23  simple 1.291e-23  (ratio 1.0000)  x-only 1.451e-23
+R=1e+04 Snx=1e-26:  optimal 1.291e-19  simple 1.291e-19  (ratio 1.0000)  x-only 1.291e-19
+R=2e+05 Snx=1e-30:  optimal 1.291e-23  simple 1.291e-23  (ratio 1.0000)  x-only 4.494e-23
+R=2e+05 Snx=1e-26:  optimal 1.291e-19  simple 1.291e-19  (ratio 1.0000)  x-only 1.291e-19
+R=1e+07 Snx=1e-30:  optimal 1.291e-23  simple 1.291e-23  (ratio 1.0000)  x-only 1.627e-21
+R=1e+07 Snx=1e-26:  optimal 1.290e-19  simple 1.291e-19  (ratio 1.0002)  x-only 1.307e-19
+--- thermal-dominated regime (kappa = 1e-2 N/V, small readout noise)
+R=1e+03 Snx=1e-40:  optimal 4.849e-23  simple 5.000e-23  (ratio 1.0312)  x-only (FDT) 1.602e-21
+R=1e+03 Snx=1e-34:  optimal 4.849e-23  simple 5.000e-23  (ratio 1.0312)  x-only (FDT) 1.602e-21
+R=2e+05 Snx=1e-40:  optimal 4.999e-23  simple 5.000e-23  (ratio 1.0002)  x-only (FDT) 3.204e-19
+R=2e+05 Snx=1e-34:  optimal 4.999e-23  simple 5.000e-23  (ratio 1.0002)  x-only (FDT) 3.204e-19
+R=1e+07 Snx=1e-40:  optimal 5.000e-23  simple 5.000e-23  (ratio 1.0000)  x-only (FDT) 1.615e-17
+R=1e+07 Snx=1e-34:  optimal 5.000e-23  simple 5.000e-23  (ratio 1.0000)  x-only (FDT) 1.615e-17
+--- range of Fig. 2 (kappa = 1e-2 N/V, Snx = 1e-40): optimal/simple vs closed form
+R/Ropt=1e-03 (R=1.96e+02, WRC=1.2e-08):  optimal/simple 0.8627  closed form 0.8627
+R/Ropt=1e-02 (R=1.96e+03, WRC=1.2e-07):  optimal/simple 0.9843  closed form 0.9843
+R/Ropt=1e-01 (R=1.96e+04, WRC=1.2e-06):  optimal/simple 0.9984  closed form 0.9984
+R/Ropt=1e+00 (R=1.96e+05, WRC=1.2e-05):  optimal/simple 0.9998  closed form 0.9998
+R/Ropt=1e+01 (R=1.96e+06, WRC=1.2e-04):  optimal/simple 1.0000  closed form 1.0000
+R/Ropt=1e+02 (R=1.96e+07, WRC=1.2e-03):  optimal/simple 1.0000  closed form 1.0000
+R/Ropt=1e+03 (R=1.96e+08, WRC=1.2e-02):  optimal/simple 1.0000  closed form 1.0000
+largest reduction of the optimal estimate below the simple reconstruction: 13.7%

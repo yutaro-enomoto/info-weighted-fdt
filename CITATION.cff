@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite the paper and this software."
+title: "Numerical checks for \"Information-weighted dissipation and the thermal noise of precision measurements\""
+version: "1.0"
+license: MIT
+authors:
+  - family-names: Enomoto
+    given-names: Yutaro
+    orcid: "https://orcid.org/0000-0001-6426-7079"
+    affiliation: "Institute of Space and Astronautical Science, Japan Aerospace Exploration Agency (ISAS/JAXA)"
+repository-code: "https://github.com/yutaro-enomoto/info-weighted-fdt"
+# doi: 10.5281/zenodo.XXXXXXX   # add after the first Zenodo release
